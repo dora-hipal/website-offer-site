@@ -9,11 +9,12 @@ CTA: mailto doralui9495@gmail.com. No fake testimonials/clients.
 - Copy: Mask — `~/workspace/adam-mask/tasks/website-offer.md` §7
 - Design: Pixel — `~/workspace/adam-mask/tasks/website-offer-design.md`
 - Stack: Next.js 15 / React 19 / TypeScript / Bun (same as Waytopick)
-- **Status: WOW redesign implemented 12 Dec 2026 (Pixel spec
-  tasks/website-offer-redesign-pixel.md); build PASS verified 21 Dec 2026.
-  Still local only — not deployed, no domain, no GitHub/Vercel project
-  documented; deploy route is Hipal's decision (see adam-mask report
-  WEBSITE-OFFER-ITEM1-2026-12-21.md).**
+- **Status: LIVE 21 Dec 2026 at https://website-offer-site.vercel.app
+  (repo github.com/dora-hipal/website-offer-site, Vercel auto-deploy
+  from main). A&M favicon/app icon added 21 Dec 2026
+  (`app/icon.svg` + `app/apple-icon.png`). No secret env vars needed;
+  optional public `NEXT_PUBLIC_SITE_URL` only overrides the canonical
+  origin when a custom domain is connected.**
 
 ## Preview locally
 

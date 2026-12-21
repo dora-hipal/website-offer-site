@@ -23,12 +23,13 @@ export const PROOF_URL = "https://waytopick-site.vercel.app";
 export const PROOF_LABEL = "waytopick-site.vercel.app";
 
 /**
- * Canonical origin for metadata/sitemap/robots. No domain/hosting
- * chosen yet (Pixel §10 item 1) — set NEXT_PUBLIC_SITE_URL at deploy
- * time; localhost default keeps local preview correct.
+ * Canonical origin for metadata/sitemap/robots. Live on Vercel since
+ * 21 Dec 2026; NEXT_PUBLIC_SITE_URL (public, not a secret) overrides
+ * it when a custom domain is connected.
  */
 export const SITE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
+  process.env.NEXT_PUBLIC_SITE_URL ??
+  "https://website-offer-site.vercel.app";
 
 function mailto(subject: string, body: string): string {
   return `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(
