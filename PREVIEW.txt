@@ -1,0 +1,5 @@
+Preview URL: https://common-cameras-train.loca.lt
+Local: http://127.0.0.1:8020 (bun run start -p 8020, ~/workspace/website-offer-site)
+Tunnel: /tmp/offer-tunnel/lt_tunnel.py KAI_INTAKE_PORT=8020
+Tunnel IP for loca.lt reminder page: 104.29.193.195
+URL changes if tunnel restarts. Preview only, not deployed.
